@@ -12,27 +12,27 @@
 
 ---
 
-## 🚀 Services
+## <img src="https://api.iconify.design/mdi/rocket-launch.svg?color=%230ea5e9" width="26" alt=""/> Services
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-### 🏛️ Government Web Apps
+### <img src="https://api.iconify.design/mdi/bank.svg?color=%230ea5e9" width="22" alt=""/> Government Web Apps
 
 WebGIS, legal-document portals (JDIH), inspectorate audit workflows, official travel-order (SPPD) systems, and monitoring & evaluation dashboards.
 
 </td>
 <td width="33%" valign="top">
 
-### 🛒 Business Web Apps
+### <img src="https://api.iconify.design/mdi/cart.svg?color=%230ea5e9" width="22" alt=""/> Business Web Apps
 
 Point of Sale, academic information systems (SiAkad), registration systems, guest books, and custom admin dashboards for your business.
 
 </td>
 <td width="33%" valign="top">
 
-### 🤖 Applied AI & Automation
+### <img src="https://api.iconify.design/mdi/robot.svg?color=%230ea5e9" width="22" alt=""/> Applied AI & Automation
 
 Local Agentic RAG — chat with your documents fully offline. Document/PDF generation, ETL & data migration, and legacy-system rewrites.
 
@@ -42,7 +42,7 @@ Local Agentic RAG — chat with your documents fully offline. Document/PDF gener
 
 ---
 
-## 🛠️ Tech Stack
+## <img src="https://api.iconify.design/mdi/tools.svg?color=%230ea5e9" width="26" alt=""/> Tech Stack
 
 <div align="center">
 
@@ -72,7 +72,7 @@ Local Agentic RAG — chat with your documents fully offline. Document/PDF gener
 
 ---
 
-## 💼 Selected Work
+## <img src="https://api.iconify.design/mdi/briefcase.svg?color=%230ea5e9" width="26" alt=""/> Selected Work
 
 > Most of my production work is for government clients and lives in private repositories — I'm happy to walk through it in detail during an interview.
 
@@ -80,14 +80,14 @@ Local Agentic RAG — chat with your documents fully offline. Document/PDF gener
 <tr>
 <td width="50%" valign="top">
 
-### 🗺️ WebGIS — Irrigation Assets
+### <img src="https://api.iconify.design/mdi/map.svg?color=%230ea5e9" width="22" alt=""/> WebGIS — Irrigation Assets
 
 Laravel 13 + Inertia/Vue mapping and monitoring of irrigation infrastructure & productivity for a regency government.
 
 </td>
 <td width="50%" valign="top">
 
-### 🏆 SENADA — Innovation Platform
+### <img src="https://api.iconify.design/mdi/trophy.svg?color=%230ea5e9" width="22" alt=""/> SENADA — Innovation Platform
 
 Laravel 13 rewrite of a legacy innovation-competition platform, with ETL migration and **300+ automated tests**.
 
@@ -96,14 +96,14 @@ Laravel 13 rewrite of a legacy innovation-competition platform, with ETL migrati
 <tr>
 <td width="50%" valign="top">
 
-### 🔍 Inspectorate Audit Workflow
+### <img src="https://api.iconify.design/mdi/clipboard-check.svg?color=%230ea5e9" width="22" alt=""/> Inspectorate Audit Workflow
 
 Assignment letters (SPT), audit reports (LHP) and examination working papers — with SSO login and role-based access.
 
 </td>
 <td width="50%" valign="top">
 
-### 🤖 Local Agentic RAG
+### <img src="https://api.iconify.design/mdi/robot.svg?color=%230ea5e9" width="22" alt=""/> Local Agentic RAG
 
 Chat with documents, fully offline — FastAPI + PostgreSQL/pgvector + OCR + Ollama + Vue 3.
 
@@ -113,22 +113,37 @@ Chat with documents, fully offline — FastAPI + PostgreSQL/pgvector + OCR + Oll
 
 ---
 
-## 📊 By the Numbers
+## <img src="https://api.iconify.design/mdi/chart-bar.svg?color=%230ea5e9" width="26" alt=""/> By the Numbers
 
-<div align="center">
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=rama1933&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rama1933&layout=compact&theme=tokyonight" alt="Top Languages"/>
+### 3,300+
 
-</div>
+Contributions in the last year
 
-- ✅ **3,300+ contributions** in the last year
-- ✅ Production systems **used daily** by government offices
-- ✅ Comfortable working **async, in English**, across time zones (UTC+8)
+</td>
+<td width="33%" align="center" valign="top">
+
+### Daily
+
+Production systems used every day by government offices
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### Async-ready
+
+Comfortable working async, in English, across time zones (UTC+8)
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🤝 Let's Work Together
+## <img src="https://api.iconify.design/mdi/handshake.svg?color=%230ea5e9" width="26" alt=""/> Let's Work Together
 
 <div align="center">
 
