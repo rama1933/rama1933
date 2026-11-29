@@ -1,51 +1,142 @@
-# Hi, I'm Muhammad Ramadhan 👋
+<div align="center">
 
-**Laravel & Vue.js Web Developer based in Indonesia — open to remote and freelance work.**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Muhammad%20Ramadhan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Laravel%20%26%20Vue.js%20Web%20Developer&descAlignY=55&descSize=18" width="100%" alt="Muhammad Ramadhan — Laravel & Vue.js Web Developer"/>
 
-I build production web applications for government and business: WebGIS,
-monitoring & evaluation systems, audit workflows, legal-document portals, and
-business apps (point of sale, academic information systems). My work runs in
-production for a regency government in South Kalimantan, Indonesia.
+[![Open to Remote Work](https://img.shields.io/badge/Open%20to-Remote%20%26%20Freelance-2ea44f?style=for-the-badge)](#-lets-work-together)
+[![Location](https://img.shields.io/badge/Based%20in-Indonesia%20(UTC%2B8)-0a66c2?style=for-the-badge)](#)
+[![Contributions](https://img.shields.io/badge/3%2C300%2B-Contributions%20last%20year-f39c12?style=for-the-badge)](#-by-the-numbers)
 
-## What I do
+**I build production web applications that government offices and businesses rely on every day — WebGIS, audit workflows, monitoring systems, and business apps, built with Laravel & Vue.js.**
 
-- 🏛️ **Government web apps** — WebGIS for irrigation assets, innovation-competition
-  platforms, inspectorate audit workflows (assignment letters, audit reports,
-  working papers), official travel-order (SPPD) systems, legal documentation (JDIH)
-- 🛒 **Business web apps** — Point of Sale, academic information systems (SiAkad),
-  guest books, registration and monitoring dashboards
-- 🤖 **Applied AI** — local Agentic RAG: chat with your documents using FastAPI,
-  PostgreSQL/pgvector, OCR and local LLMs (Ollama)
-- 🔐 SSO integration, role-based access, PDF/document generation, data migration (ETL)
-  and legacy-system rewrites
+</div>
 
-## Tech stack
+---
 
-**Backend:** PHP · Laravel · CodeIgniter · MySQL · PostgreSQL · REST API
-**Frontend:** Vue.js · Inertia.js · TypeScript · Tailwind CSS · Blade
-**Tools:** Git · Linux · Electron · Flutter (working knowledge)
+## 🚀 Services
 
-## Selected work
+<table>
+<tr>
+<td width="33%" valign="top">
 
-Most of my production work is for government clients and lives in private
-repositories — available to discuss in detail during an interview. Highlights:
+### 🏛️ Government Web Apps
 
-- **WebGIS for irrigation assets & productivity** — Laravel 13 + Inertia/Vue,
-  mapping and monitoring irrigation infrastructure for a regency government
-- **Innovation-competition platform (SENADA)** — Laravel 13 rewrite of a legacy
-  system, with ETL migration and 300+ automated tests
-- **Inspectorate audit workflow** — assignment letters (SPT), audit reports (LHP)
-  and examination working papers, with SSO login
-- **Local Agentic RAG** — chat with documents fully offline (FastAPI + pgvector +
-  OCR + Ollama + Vue 3)
+WebGIS, legal-document portals (JDIH), inspectorate audit workflows, official travel-order (SPPD) systems, and monitoring & evaluation dashboards.
 
-## By the numbers
+</td>
+<td width="33%" valign="top">
 
-- 3,300+ contributions in the last year
-- Production systems used daily by government offices
-- Comfortable working async, in English, across time zones (based in UTC+8)
+### 🛒 Business Web Apps
 
-## Let's work together
+Point of Sale, academic information systems (SiAkad), registration systems, guest books, and custom admin dashboards for your business.
 
-- 💼 Open to: remote roles & freelance projects in Laravel / PHP web development
-- 📫 Reach me via GitHub — open an issue or discussion on this repository
+</td>
+<td width="33%" valign="top">
+
+### 🤖 Applied AI & Automation
+
+Local Agentic RAG — chat with your documents fully offline. Document/PDF generation, ETL & data migration, and legacy-system rewrites.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Backend**
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Frontend**
+
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white)
+
+**Tools & More**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Filament](https://img.shields.io/badge/Filament-FFAA00?style=for-the-badge&logo=filament&logoColor=black)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+
+</div>
+
+---
+
+## 💼 Selected Work
+
+> Most of my production work is for government clients and lives in private repositories — I'm happy to walk through it in detail during an interview.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🗺️ WebGIS — Irrigation Assets
+
+Laravel 13 + Inertia/Vue mapping and monitoring of irrigation infrastructure & productivity for a regency government.
+
+</td>
+<td width="50%" valign="top">
+
+### 🏆 SENADA — Innovation Platform
+
+Laravel 13 rewrite of a legacy innovation-competition platform, with ETL migration and **300+ automated tests**.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔍 Inspectorate Audit Workflow
+
+Assignment letters (SPT), audit reports (LHP) and examination working papers — with SSO login and role-based access.
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 Local Agentic RAG
+
+Chat with documents, fully offline — FastAPI + PostgreSQL/pgvector + OCR + Ollama + Vue 3.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 By the Numbers
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=rama1933&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rama1933&layout=compact&theme=tokyonight" alt="Top Languages"/>
+
+</div>
+
+- ✅ **3,300+ contributions** in the last year
+- ✅ Production systems **used daily** by government offices
+- ✅ Comfortable working **async, in English**, across time zones (UTC+8)
+
+---
+
+## 🤝 Let's Work Together
+
+<div align="center">
+
+**Open to remote roles & freelance projects in Laravel / PHP web development.**
+
+Need a web app built, a legacy system modernised, or documents/data automated?
+Reach me via GitHub — open an issue or discussion on this repository, and I'll get back to you.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt=""/>
+
+</div>
