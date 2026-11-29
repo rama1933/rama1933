@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Muhammad%20Ramadhan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Laravel%20%26%20Vue.js%20Web%20Developer&descAlignY=55&descSize=18" width="100%" alt="Muhammad Ramadhan — Laravel & Vue.js Web Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=header" width="100%" alt=""/>
+
+# Muhammad Ramadhan
+
+**Laravel & Vue.js Web Developer**
 
 [![Open to Remote Work](https://img.shields.io/badge/Open%20to-Remote%20%26%20Freelance-2ea44f?style=for-the-badge)](#-lets-work-together)
 [![Location](https://img.shields.io/badge/Based%20in-Indonesia%20(UTC%2B8)-0a66c2?style=for-the-badge)](#)
